@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rh1-live-demo
+  title: rh1-live-demo
+  description: A simple demonstration of the art of the possible
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    github.com/project-slug: bontreger-labs/rh1-live-demo
+    devspaces.openshift.io/repository-url: https://github.com/bontreger-labs/rh1-live-demo
+    backstage.io/source-template: template:default/rh1-demo-template
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/bontreger
